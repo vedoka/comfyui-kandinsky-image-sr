@@ -4,6 +4,23 @@ A ComfyUI node for [Kandinsky Image SR 2.0](https://github.com/kandinskylab/kand
 super-resolution model from Kandinsky Lab
 ([weights](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)).
 
+## Examples
+
+Bicubic on the left, this node on the right, same crop. Run on an RTX 5080 with the default `one_step_t`.
+
+**x4, 512 px portrait to 2048 px (29 s, load included)**
+
+![Portrait upscaled x4](assets/example_face_x4.jpg)
+
+**x2, 1503 x 2000 photo to 3006 x 4000 (33 s, load included)**
+
+![Motorcycle photo upscaled x2](assets/example_moto_x2.jpg)
+
+**x4, blurred synthetic test card.** Lines come back clean, but the blurred text is rebuilt with wrong letters
+("Kandinaky", "teat").
+
+![Synthetic test upscaled x4](assets/example_synthetic_x4.jpg)
+
 ## Why a separate venv
 
 The model needs `diffusers>=0.41`, `transformers>=5.20`, `huggingface-hub>=1.32` and `safetensors>=0.8`. Most
