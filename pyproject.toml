@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-kandinsky-image-sr"
+description = "ComfyUI node for Kandinsky Image SR 2.0 (x2 and x4 upscaling), run in its own venv."
+version = "0.1.0"
+license = { file = "LICENSE" }
+# The model's own dependencies live in venv/ (see install.bat / install.sh), not in ComfyUI.
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/vedoka/comfyui-kandinsky-image-sr"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Kandinsky Image SR 2.0"
+Icon = ""
